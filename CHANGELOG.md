@@ -10,6 +10,13 @@ The SWI-Prolog version the operator and built-in tables come from is recorded in
 
 ## [Unreleased]
 
+## [0.1.2] - 2026-12-03
+
+### Fixed
+
+- A name starting with `v` lost its `v`: the grammar's whitespace set had `\v`, which
+  Lezer reads as the letter `v`, not as a vertical tab.
+
 ## [0.1.1] - 2026-11-12
 
 ### Changed
