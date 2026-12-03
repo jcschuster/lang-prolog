@@ -154,3 +154,11 @@ x :- X = {|html(Y)||<p>Y</p>|}.
 
 Program(Rule(HeadFunctor(Atom),Neck,Variable,SymbolAtom,QuasiQuotation,End))
 
+
+# Names starting with v
+
+vorfahre(X, Y) :- v(X), vater(X, Y).
+
+==>
+
+Program(Rule(HeadFunctor(Atom),ArgList(CallOpen,Variable,",",Variable,")"),Neck,Compound(Functor(Atom),ArgList(CallOpen,Variable,")")),",",Compound(Functor(Atom),ArgList(CallOpen,Variable,",",Variable,")")),End))
